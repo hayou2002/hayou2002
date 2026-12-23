@@ -1,7 +1,7 @@
 # 快乐小猫
 
 <p align="center">
-  <img src="./assets/readme/open-source-cat-soft.png" width="88%" alt="小猫在个人开源工作台前整理 AI 工作流、Hana 扩展与自动化工具">
+  <img src="./assets/readme/open-source-cat-soft.webp" width="88%" alt="小猫在个人开源工作台前整理 AI 工作流、Hana 扩展与自动化工具">
 </p>
 
 我把日常工作里的判断、操作和经验，整理成可复用、可验证、能持续演进的开源系统。
