@@ -1,7 +1,7 @@
 # 快乐小猫的个人开源主页
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="快乐小猫的个人开源工作台：AI 工作流、Hana 扩展与个人自动化实验">
+  <img src="./assets/readme/open-source-cat.png" width="100%" alt="小猫在个人开源工作台前整理 AI 工作流、Hana 扩展与自动化工具">
 </p>
 
 我在做一件很具体的事：把日常工作里反复出现的判断、操作和经验，整理成**可复用、可验证、能继续演进的开源系统**。
